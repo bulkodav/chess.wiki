@@ -1,5 +1,6 @@
 ##  Description
-This project was created as a semestral project for the course "Programming in Java" as a part of Bachelor's program "Software engineering and technologies" at Czech Technical University in Prague. 
+This project was created as a semestral project for the course "Programming in Java" as a part of Bachelor's program "Software engineering and technologies" at Czech Technical University in Prague. It uses guava 21.0 library which is among the files as a jar file. More information about the library here: https://github.com/google/guava.
+
 ## Features
 * Complete control of game rules (Change of turns, moves of pieces, castling, passant, etc.)
 * Possibility to play Player vs. Player, CPU vs. Player and CPU vs. CPU
