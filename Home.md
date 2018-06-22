@@ -7,4 +7,4 @@ This project was created as a semestral project for the course "Programming in J
 * With an option to use the classic chess clock, time spent clock or no clock at all. 
 * Game can be saved in PGN format and loaded back from PGN file.
 ## Testing
-File in this repository with the name "Testing Java chess documentation by Vavro and Bulko.pdf" was created as another semestral project for the course "Testing software" with a collaboration with my colleague Martin Vavro.
+File in this repository with the name "Testing Java chess documentation by Vavro and Bulko.pdf" was created as another semestral project for the course "Testing software" with a collaboration with my colleague Martin Vavro. This file contains a testing analysis of the Java Chess project. 
